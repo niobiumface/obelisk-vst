@@ -2,6 +2,8 @@
 
 Drone generator instrument with a monolith on an empty plain as its interface: eight sound layers – core, sub, fifth, swarm, wind, choir, bells and shimmer – on up to 12 voices, 16 chords, five filter types, a motion LFO with chaos, and UNREST, DEPTH, SPACE and SURGE for living, breathing drones. Every layer is a glowing crack in the stone. 16 factory presets from MONOLITH to DROWNED BELL.
 
+<img src="docs/screenshot.png" alt="Obelisk plugin window" width="720">
+
 Free VST3 instrument for Windows by [n-f.pro](https://n-f.pro/tools/obelisk/). Requirements: Windows 10/11 x64; 64-bit DAW with VST3 instrument support or the Standalone x64 executable (in DRONE mode Obelisk sounds without MIDI); Built with C++20 & JUCE.
 
 ## Download
